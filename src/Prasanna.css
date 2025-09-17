@@ -1,0 +1,11 @@
+.memberCard {
+  padding: 20px;
+  background-color: aquamarine;
+  /*margin:20px;*/
+  gap:20px;
+}
+
+.member-sub-heading{
+  color: grey;
+  font-weight: bold;
+}
