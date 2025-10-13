@@ -1,9 +1,5 @@
-.members-container{
-  display:flex;
-  justify-content: space-evenly;
-  gap:20px;
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
+
+.center-screen{
+  margin:20px 100px 0px 100px;
 }
 

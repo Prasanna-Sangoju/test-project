@@ -2,6 +2,9 @@ import logo from './logo.svg';
 import './App.css';
 import { NewStart } from "./Prasanna";
 import AboutMem from './about/AboutMem';
+import Header from './header/header.js';
+import MemberList from './components/Memberlist/Memberlist';
+// import Section from './components/section/section'; // ✅ only if you actually made this component
 
 const people = [
   { name: "Rajesh", city: "Mumbai" },
@@ -14,29 +17,31 @@ const people = [
   { name: "Deepa", city: "Pune" },
   { name: "Mohit", city: "Jaipur" },
   { name: "Ananya", city: "Bhubaneswar" },
+  { name: "Aarav", city: "Surat" },
+  { name: "Kavya", city: "Nagpur" },
+  { name: "Nikhil", city: "Indore" },
+  { name: "Ritika", city: "Vadodara" },
+  { name: "Aditya", city: "Chandigarh" },
+  { name: "Pooja", city: "Coimbatore" },
+  { name: "Vikram", city: "Patna" },
+  { name: "Simran", city: "Visakhapatnam" },
+  { name: "Harsh", city: "Lucknow" },
+  { name: "Tanvi", city: "Mysore" }
 ];
 
-//jsx - javascript xml
 function App() {
   return (
     <div>
-      {/* Example heading */}
-      <h1 style={{ backgroundColor: "green", textAlign: "center" }}>
-        Learning React-JS is very Simple
-      </h1>
+      <Header />
 
-      {/* About component */}
-      <AboutMem />
+      <div className="center-screen">
+        <section>About Us</section>
+        <AboutMem />
 
-      {/* Render members */}
-      <div className="members-container">
-        {people.map((person, index) => (
-          <NewStart
-            key={index}
-            values={{ name: person.name, city: person.city }}
-            className="memberCard"
-          />
-        ))}
+        <section title="Members">
+          {/* ✅ Pass people here */}
+          <MemberList people={people} />
+        </section>
       </div>
     </div>
   );

@@ -1,11 +1,15 @@
+.members-container {
+  display: flex;          /* align children in row */
+  flex-wrap: wrap;        /* allow wrapping */
+  gap: 20px;              /* spacing between cards */
+  justify-content: center; /* optional: center cards */
+  align-items: flex-start; /* align to top */
+}
+
 .memberCard {
   padding: 20px;
   background-color: aquamarine;
-  /*margin:20px;*/
-  gap:20px;
-}
-
-.member-sub-heading{
-  color: grey;
-  font-weight: bold;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 120px; /* uniform width */
 }

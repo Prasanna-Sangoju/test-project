@@ -1,0 +1,7 @@
+.members-container {
+  display: flex;         /* side by side */
+  flex-wrap: wrap;       /* move to next line if needed */
+  gap: 20px;             /* spacing between cards */
+  justify-content: center; /* center them horizontally */
+  align-items: flex-start;
+}
